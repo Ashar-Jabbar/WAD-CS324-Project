@@ -3,6 +3,7 @@
     padding: 0;
     box-sizing: border-box;
 }
+
 body {
     font-family: Arial, sans-serif;
     background: #f5f7f3;
@@ -40,6 +41,7 @@ nav a {
 nav a:hover {
     background: #e2ebe3;
 }
+
 .filters {
     display: flex;
     gap: 10px;
@@ -86,6 +88,7 @@ nav a:hover {
     font-size: 13px;
     color: #777;
 }
+
 footer {
     text-align: center;
     padding: 25px;
@@ -94,6 +97,61 @@ footer {
     margin-top: 40px;
 }
 
+main {
+    max-width: 1100px;
+    width: 100%;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+.wardrobe-summary {
+    margin-bottom: 20px;
+    padding: 12px 16px;
+    background: white;
+    border-left: 4px solid #315b49;
+    border-top: 1px solid #ddd;
+    border-right: 1px solid #ddd;
+    border-bottom: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: bold;
+    color: #315b49;
+}
+
+.clothing {
+    padding: 12px;
+    background: white;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.clothing:hover {
+    border-color: #8da7bd;
+}
+
+.clothing.selected {
+    border-color: #315b49;
+    background: #e2ebe3;
+}
+
+.clothing .image {
+    height: 140px;
+    background: #e4ebe2;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    color: #315b49;
+}
+
+.clothing .price {
+    font-weight: bold;
+    color: #315b49;
+    margin-top: 6px;
+}
 
 @media (max-width: 600px) {
     .clothes {

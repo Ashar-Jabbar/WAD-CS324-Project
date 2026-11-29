@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,6 +8,7 @@
     <link rel="stylesheet" href="index.css">
     <script type="module" src="index.js"></script>
 </head>
+
 <body data-page="home">
     <div id="site-header"></div>
 
@@ -35,8 +37,11 @@
 
         <section class="AI">
             <div class="today">
-                <h3>Today's Outfit</h3>
+                <h3>Today's Outfit <small>(Click items to build your look)</small></h3>
                 <div class="pic" id="today-outfit"></div>
+                <div class="outfit-summary" id="outfit-summary">
+                    Selected Items: 0 | Total Outfit Value: Rs. 0
+                </div>
             </div>
 
             <div class="tips">
@@ -48,4 +53,5 @@
 
     <div id="site-footer"></div>
 </body>
+
 </html>
