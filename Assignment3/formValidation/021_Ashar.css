@@ -1,0 +1,172 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f7f3;
+    color: #26352d;
+}
+
+header {
+    background: white;
+    text-align: center;
+    padding: 25px;
+    border-bottom: 1px solid #ddd;
+}
+
+header h1 {
+    color: #315b49;
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+header p {
+    color: #777;
+}
+
+main {
+    width: 100%;
+    max-width: 650px;
+    margin: 35px auto;
+    padding: 15px;
+}
+
+form {
+    background: white;
+    padding: 30px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+}
+
+form h2 {
+    color: #315b49;
+    margin-bottom: 25px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group > label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.form-group input[type="text"],
+.form-group input[type="number"],
+.form-group select,
+.form-group input[type="file"] {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+    background: white;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    outline: none;
+    border-color: #315b49;
+    box-shadow: 0 0 4px rgba(49, 91, 73, 0.3);
+}
+
+.options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 20px;
+}
+
+.options label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-weight: normal;
+}
+
+.options input {
+    accent-color: #315b49;
+}
+
+.error {
+    display: block;
+    color: #c0392b;
+    font-size: 13px;
+    margin-top: 6px;
+    min-height: 16px;
+}
+
+.invalid {
+    border-color: #c0392b !important;
+}
+
+.valid {
+    border-color: #315b49 !important;
+}
+
+button {
+    width: 100%;
+    padding: 13px;
+    margin-top: 10px;
+    background: #315b49;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background: #254638;
+}
+
+.reset-button {
+    background: #777;
+}
+
+.reset-button:hover {
+    background: #555;
+}
+
+#imagePreview {
+    display: none;
+    width: 100%;
+    max-height: 250px;
+    object-fit: contain;
+    margin-top: 12px;
+    padding: 8px;
+    background: #f5f7f3;
+    border-radius: 8px;
+}
+
+#successMessage {
+    color: #315b49;
+    text-align: center;
+    font-weight: bold;
+    margin-top: 15px;
+    overflow-wrap: anywhere;
+}
+
+footer {
+    text-align: center;
+    background: white;
+    color: #777;
+    padding: 25px;
+    margin-top: 40px;
+}
+
+@media (max-width: 500px) {
+    form {
+        padding: 20px;
+    }
+
+    .options {
+        flex-direction: column;
+        gap: 10px;
+    }
+}

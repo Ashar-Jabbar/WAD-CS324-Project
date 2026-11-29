@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New Wardrobe Item | VISION</title>
+    <link rel="stylesheet" href="021_Ashar.css">
+    <script src="021_Ashar.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>VISION</h1>
+        <p>New Wardrobe Item Registration</p>
+    </header>
+
+    <main>
+        <form id="wardrobeForm" novalidate>
+            <h2>Add a Clothing Item</h2>
+
+            <div class="form-group">
+                <label for="itemName">Item Name</label>
+                <input type="text" id="itemName" placeholder="e.g. Blue Casual Shirt">
+                <small class="error" id="itemNameError"></small>
+            </div>
+
+            <div class="form-group">
+                <label for="category">Category</label>
+                <select id="category">
+                    <option value="">Select category</option>
+                    <option value="Shirts">Shirts</option>
+                    <option value="Pants">Pants</option>
+                    <option value="Footwear">Footwear</option>
+                    <option value="Outerwear">Outerwear</option>
+                    <option value="Accessories">Accessories</option>
+                </select>
+                <small class="error" id="categoryError"></small>
+            </div>
+
+            <div class="form-group">
+                <label for="colour">Main Colour</label>
+                <input type="text" id="colour" placeholder="e.g. Navy Blue">
+                <small class="error" id="colourError"></small>
+            </div>
+
+            <div class="form-group">
+                <label>Season</label>
+                <div class="options">
+                    <label><input type="radio" name="season" value="Summer"> Summer</label>
+                    <label><input type="radio" name="season" value="Winter"> Winter</label>
+                    <label><input type="radio" name="season" value="Spring"> Spring</label>
+                    <label><input type="radio" name="season" value="Autumn"> Autumn</label>
+                    <label><input type="radio" name="season" value="All Season"> All Season</label>
+                </div>
+                <small class="error" id="seasonError"></small>
+            </div>
+
+            <div class="form-group">
+                <label>Clothing Type</label>
+                <div class="options">
+                    <label><input type="checkbox" name="type" value="Casual"> Casual</label>
+                    <label><input type="checkbox" name="type" value="Formal"> Formal</label>
+                    <label><input type="checkbox" name="type" value="Sportswear"> Sportswear</label>
+                    <label><input type="checkbox" name="type" value="Traditional"> Traditional</label>
+                </div>
+                <small class="error" id="typeError"></small>
+            </div>
+
+            <div class="form-group">
+                <label for="price">Purchase Price (PKR)</label>
+                <input type="number" id="price" placeholder="e.g. 2500" min="0" step="0.01">
+                <small class="error" id="priceError"></small>
+            </div>
+
+            <div class="form-group">
+                <label for="photo">Upload Clothing Image</label>
+                <input type="file" id="photo" accept="image/png, image/jpeg, image/webp">
+                <small class="error" id="photoError"></small>
+                <img id="imagePreview" alt="Clothing image preview">
+            </div>
+
+            <button type="submit">Register Item</button>
+            <button type="reset" class="reset-button">Clear Form</button>
+
+            <p id="successMessage"></p>
+        </form>
+    </main>
+
+    <footer>
+        <p>© VISION Wardrobe</p>
+    </footer>
+
+</body>
+</html>
