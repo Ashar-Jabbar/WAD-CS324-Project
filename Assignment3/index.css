@@ -202,6 +202,43 @@ footer {
     margin-top: 40px;
 }
 
+.outfit-item {
+    border: 2px solid transparent;
+    border-radius: 8px;
+    padding: 6px;
+    text-align: center;
+    cursor: pointer;
+    background: #f5f7f3;
+    transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.outfit-item:hover {
+    border-color: #8da7bd;
+}
+
+.outfit-item.selected {
+    border-color: #315b49;
+    background: #e2ebe3;
+}
+
+.outfit-item p {
+    font-size: 12px;
+    margin-top: 6px;
+    font-weight: bold;
+    color: #26352d;
+}
+
+.outfit-summary {
+    margin-top: 15px;
+    padding: 10px 12px;
+    background: #f5f7f3;
+    border-left: 4px solid #315b49;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: bold;
+    color: #315b49;
+}
+
 @media (max-width: 700px) {
     header {
         flex-wrap: wrap;
