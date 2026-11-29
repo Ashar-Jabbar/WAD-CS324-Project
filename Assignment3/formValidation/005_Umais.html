@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Style Profile &amp; Outfit Preferences | VISION</title>
+    <link rel="stylesheet" href="005_Muhammad.css">
+    <script src="005_Muhammad.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <div class="logo">VISION</div>
+        <nav>
+            <a href="../index.html">Home</a>
+            <a href="../pages/html/wardrobe.html">Wardrobe</a>
+            <a href="../pages/html/insight.html">New Insight</a>
+        </nav>
+    </header>
+
+    <main>
+        <p class="breadcrumb">Home &gt; Personal Style Profile</p>
+
+        <section class="form-wrapper">
+            <h1>Personal Style Profile</h1>
+            <p class="subtitle">Tell VISION your preferences to tailor daily outfit recommendations.</p>
+
+            <form id="style-profile-form" novalidate>
+                <!-- 1. Full Name -->
+                <div class="form-group">
+                    <label for="full-name">Full Name *</label>
+                    <input type="text" id="full-name" name="fullName" placeholder="e.g., Muhammad Umais">
+                    <span class="error-msg" id="error-full-name"></span>
+                </div>
+
+                <!-- 2. Email -->
+                <div class="form-group">
+                    <label for="email">Email Address *</label>
+                    <input type="email" id="email" name="email" placeholder="e.g., umais@example.com">
+                    <span class="error-msg" id="error-email"></span>
+                </div>
+
+                <!-- 3. Phone Number -->
+                <div class="form-group">
+                    <label for="phone">Phone Number *</label>
+                    <input type="tel" id="phone" name="phone" placeholder="e.g., 0300-1234567">
+                    <span class="error-msg" id="error-phone"></span>
+                </div>
+
+                <!-- 4. Age -->
+                <div class="form-group">
+                    <label for="age">Age *</label>
+                    <input type="number" id="age" name="age" placeholder="e.g., 21">
+                    <span class="error-msg" id="error-age"></span>
+                </div>
+
+                <!-- 5. Preferred Style (Radio Buttons) -->
+                <fieldset class="form-group">
+                    <legend>Preferred Style *</legend>
+                    <div class="option-grid">
+                        <label class="option-item"><input type="radio" name="style" value="Minimalist">
+                            Minimalist</label>
+                        <label class="option-item"><input type="radio" name="style" value="Smart Casual"> Smart
+                            Casual</label>
+                        <label class="option-item"><input type="radio" name="style" value="Streetwear">
+                            Streetwear</label>
+                        <label class="option-item"><input type="radio" name="style" value="Formal"> Formal</label>
+                    </div>
+                    <span class="error-msg" id="error-style"></span>
+                </fieldset>
+
+                <!-- 6. Favourite Colours (Checkboxes) -->
+                <fieldset class="form-group">
+                    <legend>Favourite Colours (Select at least 2) *</legend>
+                    <div class="option-grid">
+                        <label class="option-item"><input type="checkbox" name="colors" value="Sage Green"> Sage
+                            Green</label>
+                        <label class="option-item"><input type="checkbox" name="colors" value="Charcoal">
+                            Charcoal</label>
+                        <label class="option-item"><input type="checkbox" name="colors" value="Slate Blue"> Slate
+                            Blue</label>
+                        <label class="option-item"><input type="checkbox" name="colors" value="Terracotta">
+                            Terracotta</label>
+                        <label class="option-item"><input type="checkbox" name="colors" value="Beige"> Beige</label>
+                        <label class="option-item"><input type="checkbox" name="colors" value="White"> White</label>
+                    </div>
+                    <span class="error-msg" id="error-colors"></span>
+                </fieldset>
+
+                <!-- 7. Primary Occasion (Dropdown) -->
+                <div class="form-group">
+                    <label for="occasion">Primary Occasion *</label>
+                    <select id="occasion" name="occasion">
+                        <option value="">-- Select an occasion --</option>
+                        <option value="University / Everyday">University / Everyday</option>
+                        <option value="Office / Professional">Office / Professional</option>
+                        <option value="Formal Event / Dinner">Formal Event / Dinner</option>
+                        <option value="Gym / Activewear">Gym / Activewear</option>
+                    </select>
+                    <span class="error-msg" id="error-occasion"></span>
+                </div>
+
+                <!-- 8. Preferred Outfit Fit (Dropdown) -->
+                <div class="form-group">
+                    <label for="fit">Preferred Outfit Fit *</label>
+                    <select id="fit" name="fit">
+                        <option value="">-- Select preferred fit --</option>
+                        <option value="Slim Fit">Slim Fit</option>
+                        <option value="Regular Fit">Regular Fit</option>
+                        <option value="Relaxed / Oversized">Relaxed / Oversized</option>
+                    </select>
+                    <span class="error-msg" id="error-fit"></span>
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit" class="btn-submit">Save Style Profile</button>
+                    <button type="reset" class="btn-reset">Reset</button>
+                </div>
+            </form>
+
+            <!-- Live Summary / Recommendation Output after Valid Submission -->
+            <div id="profile-result" class="profile-result hidden" aria-live="polite"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© VISION Wardrobe — Muhammad Umais (04072413005)</p>
+    </footer>
+</body>
+
+</html>
