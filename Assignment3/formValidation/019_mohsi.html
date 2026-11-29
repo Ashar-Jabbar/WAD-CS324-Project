@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="019_mohsi.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>VISION</h1>
+        <h2>Style Feedback & Contact Form</h2>
+
+        <form id="feedbackForm" novalidate>
+
+            <label>Full Name</label>
+            <input type="text" id="name" placeholder="Enter your full name">
+            <small></small>
+
+            <label>Email Address</label>
+            <input type="email" id="email" placeholder="Enter your email">
+            <small></small>
+
+            <label>Phone Number</label>
+            <input type="tel" id="phone" placeholder="03XXXXXXXXX">
+            <small></small>
+
+            <label>Feedback Category</label>
+            <select id="category">
+                <option value="">Select a category</option>
+                <option value="Clothing">Clothing</option>
+                <option value="Accessories">Accessories</option>
+                <option value="Customer Service">Customer Service</option>
+                <option value="Website">Website</option>
+                <option value="Other">Other</option>
+            </select>
+            <small></small>
+
+            <label>How many items did you try?</label>
+            <input type="number" id="items" placeholder="Enter number of items">
+            <small></small>
+
+            <label>Rate Your Experience</label>
+
+            <div class="options">
+                <label><input type="radio" name="rating" value="1"> 1</label>
+                <label><input type="radio" name="rating" value="2"> 2</label>
+                <label><input type="radio" name="rating" value="3"> 3</label>
+                <label><input type="radio" name="rating" value="4"> 4</label>
+                <label><input type="radio" name="rating" value="5"> 5</label>
+            </div>
+
+            <small id="ratingError"></small>
+
+            <label>Your Message</label>
+            <textarea id="message" placeholder="Share your feedback..."></textarea>
+            <small></small>
+
+            <div class="checkbox">
+                <input type="checkbox" id="recommend">
+                <label for="recommend">
+                    I would recommend VISION to others.
+                </label>
+            </div>
+
+            <button type="submit">Submit Feedback</button>
+
+        </form>
+    </div>
+
+    <script src="019_mohsi.js"></script>
+
+</body>
+</html>
