@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
@@ -10,19 +11,40 @@
 </head>
 
 <body data-page="wardrobe">
+
     <div id="site-header"></div>
 
     <main>
         <h1>My Wardrobe</h1>
-        <p>All your clothing items in one place. Click items below to build an outfit and calculate its total value.</p>
 
-        <section class="filters" id="filter-buttons">
-            <button data-category="All">All</button>
-            <button data-category="Shirts">Shirts</button>
-            <button data-category="Pants">Pants</button>
-            <button data-category="Footwear">Footwear</button>
-            <button data-category="Outerwear">Outerwear</button>
-            <button data-category="Accessories">Accessories</button>
+        <p class="intro">
+            All your clothing items in one place. Select items to build an outfit
+            and calculate its total value.
+        </p>
+
+        <section class="controls">
+
+            <div class="filters" id="filter-buttons">
+                <button class="active" data-category="All">All</button>
+                <button data-category="Shirts">Shirts</button>
+                <button data-category="Pants">Pants</button>
+                <button data-category="Footwear">Footwear</button>
+                <button data-category="Outerwear">Outerwear</button>
+                <button data-category="Accessories">Accessories</button>
+            </div>
+
+            <div class="sorting">
+                <label for="sort-options">Sort by:</label>
+
+                <select id="sort-options">
+                    <option value="default">Default</option>
+                    <option value="az">Name: A to Z</option>
+                    <option value="za">Name: Z to A</option>
+                    <option value="low-high">Price: Low to High</option>
+                    <option value="high-low">Price: High to Low</option>
+                </select>
+            </div>
+
         </section>
 
         <div class="wardrobe-summary" id="wardrobe-summary">
@@ -33,6 +55,6 @@
     </main>
 
     <div id="site-footer"></div>
-</body>
 
+</body>
 </html>
