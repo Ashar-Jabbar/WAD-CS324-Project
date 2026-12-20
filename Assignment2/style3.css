@@ -18,7 +18,10 @@ header {
     border-bottom: 1px solid #ddd;
 }
 
-
+main {
+    margin-left: 120px;
+    margin-right: 120px;
+}
 .logo {
     font-size: 24px;
     font-weight: bold;
