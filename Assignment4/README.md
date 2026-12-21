@@ -140,3 +140,132 @@ vercel --prod
 1. Open `https://<your-project>.vercel.app/api/health` — you should see `{"ok":true,"database":"vision_wardrobe","itemCount":...}`.
 2. Open `/` — **Today Outfit** loads items from MongoDB, and **Tips** calls `/api/tips` using Google Gemini or Groq (with fallback default tips if no key is configured).
 3. Open **New Insight** to add items and **My Wardrobe** to filter, sort, build outfits, and delete items.
+
+## 6. Prompts
+Create a modern, responsive, AI-powered fashion and wardrobe management website called VISION – Your Wardrobe, Styled Smarter.
+
+1. Website Concept
+
+Build a smart digital wardrobe platform that allows users to upload pictures of their clothes, organize their clothing collection, discover outfit combinations, and receive personalized fashion recommendations using AI.
+
+2. Design and UI
+
+- Modern, minimal, elegant fashion-focused design.
+- Premium aesthetic with a clean white, black, and neutral color palette.
+- Beautiful typography and professional spacing.
+- High-quality fashion photography.
+- Smooth animations and hover effects.
+- Fully responsive on desktop, tablet, and mobile.
+- Clean navigation bar with logo and menu.
+
+3. Main Navigation
+
+Include:
+
+- Home
+- Wardrobe
+- New Insight
+- Login
+- Sign Up
+
+4. Homepage
+
+Create an attractive hero section featuring:
+
+VISION
+"Your wardrobe, styled smarter."
+
+Include:
+
+- Fashion-related hero imagery.
+- A clear introduction to the platform.
+- Call-to-action buttons: Explore Wardrobe and Get Started.
+
+5. Color Combinations
+
+Create a section displaying attractive clothing color combinations with visual examples.
+
+Show different color palettes and explain which clothing colors work well together.
+
+6. How It Works
+
+Display three steps with icons or illustrations:
+
+1. Upload – Add photos of your clothes.
+2. Organise – Organize your digital wardrobe.
+3. Get Outfits – Discover new clothing combinations.
+
+7. My Wardrobe
+
+Create a functional digital wardrobe where users can:
+
+- Upload clothing images.
+- Add clothing names and descriptions.
+- Categorize clothes into shirts, trousers, jeans, jackets, shoes, accessories, etc.
+- Filter clothes by category, color, and season.
+- Edit and delete clothing items.
+- View all uploaded clothes in a beautiful image grid.
+
+8. AI Stylist
+
+Create an AI-powered outfit recommendation feature.
+
+Users should be able to:
+
+- Select an occasion (Casual, Formal, Office, Party, Wedding, Sports).
+- Select weather or season.
+- Generate outfits using their uploaded wardrobe.
+- View complete outfit combinations.
+- Receive styling recommendations.
+
+9. Today Outfit
+
+Add a dedicated section called "Today Outfit".
+
+Include:
+
+- New AI Outfit button.
+- Display recommended clothing combinations.
+- Show outfit images.
+- Explain why the selected clothes match.
+- Allow users to generate another outfit.
+
+10. AI Fashion Tips
+
+Create a section where users can receive personalized fashion tips.
+
+Include:
+
+- Color matching suggestions.
+- Clothing combinations.
+- Accessory recommendations.
+- Fashion and styling advice.
+
+11. Authentication
+
+Create functional:
+
+- Sign Up page.
+- Login page.
+- Logout functionality.
+- User profile.
+- Individual wardrobe for each user.
+
+12. Technical Requirements
+
+- Use a modern frontend framework such as React or Next.js.
+- Use Tailwind CSS for styling.
+- Use a database to store user accounts and wardrobe items.
+- Implement image uploads with persistent storage.
+- Integrate an AI API for outfit recommendations and styling tips.
+- Ensure all navigation links and buttons work.
+- Include proper loading states, error messages, and empty states.
+- Protect user-specific wardrobe data.
+
+13. Important Instructions
+
+Do not create a static website or a simple UI prototype. Build a fully functional application with working features.
+
+Maintain the original VISION branding and concept while improving the visual design, user experience, and overall functionality.
+
+The final result should look like a premium AI fashion startup product, with a polished, professional, and user-friendly interface.
